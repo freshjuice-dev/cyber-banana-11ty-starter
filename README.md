@@ -27,8 +27,8 @@ A cyberpunk-themed developer portfolio starter for building fast, neon-lit stati
 
 ### Prerequisites
 
-- Node.js 24 or higher (see `.nvmrc`)
-- npm
+- Node.js 24 LTS, version 24.15.0 or later on the 24.x line (see `.nvmrc`)
+- npm 10 or later
 
 ### Installation
 
